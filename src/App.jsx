@@ -57,7 +57,7 @@ const CASES = [
     solution: "Desarrollé un prototipo web funcional que automatiza el ciclo completo: ingesta de datos desde múltiples fuentes, cálculo automatizado de indicadores con reglas de validación, generación de dashboards en tiempo real y exportación de informes estandarizados. La arquitectura permite escalar a diferentes tipos de operaciones.",
     results: [
       { metric: "95%", label: "Reducción en tiempo de análisis", icon: "⏱️" },
-      { metric: "402%", label: "ROI proyectado", icon: "📈" },
+      { metric: "5 días → 20 min", label: "Tiempo de análisis", icon: "📈" },
       { metric: "100%", label: "Trazabilidad de datos", icon: "🔗" },
       { metric: "0", label: "Errores de cálculo", icon: "✅" },
     ],
@@ -510,7 +510,7 @@ export default function Portfolio() {
               {[
                 { val: "35,000+", label: "Registros procesados", color: "#0F766E" },
                 { val: "95%", label: "Reducción de tiempo", color: "#7C3AED" },
-                { val: "402%", label: "ROI proyectado", color: "#DC2626" },
+                { val: "5", label: "Días → 20 minutos", color: "#DC2626" },
                 { val: "4", label: "Proyectos completados", color: "#D97706" },
               ].map((s, i) => (
                 <div key={i} style={{
